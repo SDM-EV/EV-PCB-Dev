@@ -889,8 +889,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SM07B-ZESS-TB:SM07B-ZESS-TBLFSN"
-			(body_styles demorgan)
+		(symbol "S07B-PASK-2:S07B-PASK-2LFSN"
 			(pin_names
 				(offset 0.254)
 			)
@@ -909,7 +908,7 @@
 					)
 				)
 			)
-			(property "Value" "SM07B-ZESS-TBLFSN"
+			(property "Value" "S07B-PASK-2LFSN"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -919,7 +918,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CONN7_SM07B-ZESS_JST"
+			(property "Footprint" "CONN7_K-2LFSN_JST"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -931,7 +930,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "SM07B-ZESS-TBLFSN"
+			(property "Datasheet" "S07B-PASK-2LFSN"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -964,7 +963,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "SM07B-ZESS-TB(LF)(SN)"
+			(property "ki_keywords" "S07B-PASK-2(LF)(SN)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -975,7 +974,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "CONN7_SM07B-ZESS_JST"
+			(property "ki_fp_filters" "CONN7_K-2LFSN_JST"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -986,7 +985,7 @@
 					)
 				)
 			)
-			(symbol "SM07B-ZESS-TBLFSN_1_1"
+			(symbol "S07B-PASK-2LFSN_0_1"
 				(polyline
 					(pts
 						(xy 5.08 2.54) (xy 5.08 -17.78)
@@ -1254,434 +1253,6 @@
 				(polyline
 					(pts
 						(xy 10.16 -15.24) (xy 8.89 -16.0867)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 2.54) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 -17.78) (xy 12.7 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -5.08 0)
-					(length 5.08)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -7.62 0)
-					(length 5.08)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -10.16 0)
-					(length 5.08)
-					(name "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -12.7 0)
-					(length 5.08)
-					(name "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -15.24 0)
-					(length 5.08)
-					(name "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SM07B-ZESS-TBLFSN_1_2"
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 5.08 -17.78)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -17.78) (xy 12.7 -17.78)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 8.89 0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 8.89 -0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 8.89 -1.6933)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 8.89 -3.3867)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -5.08) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -5.08) (xy 8.89 -4.2333)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -5.08) (xy 8.89 -5.9267)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -7.62) (xy 5.08 -7.62)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -7.62) (xy 8.89 -6.7733)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -7.62) (xy 8.89 -8.4667)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -10.16) (xy 5.08 -10.16)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -10.16) (xy 8.89 -9.3133)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -10.16) (xy 8.89 -11.0067)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -12.7) (xy 5.08 -12.7)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -12.7) (xy 8.89 -11.8533)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -12.7) (xy 8.89 -13.5467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -15.24) (xy 5.08 -15.24)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -15.24) (xy 8.89 -14.3933)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -15.24) (xy 8.89 -16.0867)
 					)
 					(stroke
 						(width 0.127)
@@ -2339,6 +1910,103 @@
 		)
 	)
 	(symbol
+		(lib_id "S07B-PASK-2:S07B-PASK-2LFSN")
+		(at 63.5 43.18 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0edde05d-314f-4c2d-b180-2ac639e83158")
+		(property "Reference" "J1"
+			(at 36.83 46.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "S07B-PASK-2LFSN"
+			(at 36.83 49.276 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "S07B-PASK-2:CONN7_K-2LFSN_JST"
+			(at 63.5 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "S07B-PASK-2LFSN"
+			(at 63.5 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "47e8d613-411f-4985-a850-da72dd4c6496")
+		)
+		(pin "6"
+			(uuid "de01e538-9b82-4ec9-b69c-eb29f6a6e3ba")
+		)
+		(pin "7"
+			(uuid "3eba529f-34ce-4a41-a025-c4988ca929f6")
+		)
+		(pin "4"
+			(uuid "844be55a-4691-4511-a372-1e11ba3fe1e6")
+		)
+		(pin "1"
+			(uuid "ae1da907-efe6-4169-b83f-b12293b11303")
+		)
+		(pin "3"
+			(uuid "62652e65-f291-4a17-ac14-d85e34550756")
+		)
+		(pin "5"
+			(uuid "a7af57d4-2e77-433c-afdc-af1fef4b0e4d")
+		)
+		(instances
+			(project "sdm27ev-cell-tap-fuses"
+				(path "/b8259b6a-c053-474c-862b-2f64609642a6"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Fuse_Small")
 		(at 68.58 80.01 0)
 		(unit 1)
@@ -2491,103 +2159,6 @@
 			(project "sdm27ev-cell-tap-fuses"
 				(path "/b8259b6a-c053-474c-862b-2f64609642a6"
 					(reference "F10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SM07B-ZESS-TB:SM07B-ZESS-TBLFSN")
-		(at 63.5 43.18 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3909b560-1fb5-476b-97bd-fbacae159e46")
-		(property "Reference" "J1"
-			(at 37.338 48.006 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "SM07B-ZESS-TBLFSN"
-			(at 37.338 50.546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "SM07B-ZESS-TB:CONN7_SM07B-ZESS_JST"
-			(at 63.5 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "SM07B-ZESS-TBLFSN"
-			(at 63.5 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "abde177f-3499-47be-b1f4-88a8692249f3")
-		)
-		(pin "1"
-			(uuid "e0263236-ea68-462a-842d-75fa792f6905")
-		)
-		(pin "3"
-			(uuid "591d04bc-0b7b-4239-9707-aed71b441e58")
-		)
-		(pin "4"
-			(uuid "7a9b5835-31c6-4bdd-8c0e-0a94fa6011d6")
-		)
-		(pin "7"
-			(uuid "7f2ba75e-a453-4d3a-b9e6-ebef15cc556c")
-		)
-		(pin "5"
-			(uuid "13d2dd5b-4515-4617-9749-a79f5468bdcd")
-		)
-		(pin "6"
-			(uuid "90ac066f-c9aa-4fde-981f-2d706deb2a40")
-		)
-		(instances
-			(project "sdm27ev-cell-tap-fuses"
-				(path "/b8259b6a-c053-474c-862b-2f64609642a6"
-					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -3223,6 +2794,103 @@
 		)
 	)
 	(symbol
+		(lib_id "S07B-PASK-2:S07B-PASK-2LFSN")
+		(at 63.5 64.77 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8611ea2b-14dd-4528-833b-d4ea7048aa35")
+		(property "Reference" "J2"
+			(at 36.83 68.326 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "S07B-PASK-2LFSN"
+			(at 36.83 70.866 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "S07B-PASK-2:CONN7_K-2LFSN_JST"
+			(at 63.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "S07B-PASK-2LFSN"
+			(at 63.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5b4871cf-0ab0-430d-ae71-415727d6f736")
+		)
+		(pin "6"
+			(uuid "972c9616-68de-4a45-9631-549cd0b6d4c8")
+		)
+		(pin "7"
+			(uuid "201d5ea0-b93e-4a2a-a500-8fe4c60e9775")
+		)
+		(pin "4"
+			(uuid "c26584b8-93db-42ff-978a-28b85c3e4c35")
+		)
+		(pin "1"
+			(uuid "202dc379-89f6-451f-b2c6-09aa753aeced")
+		)
+		(pin "3"
+			(uuid "9016a260-aaca-4201-93f3-102369e020d4")
+		)
+		(pin "5"
+			(uuid "23a5b5d0-c1dc-45fd-a598-1914af0e07e0")
+		)
+		(instances
+			(project "sdm27ev-cell-tap-fuses"
+				(path "/b8259b6a-c053-474c-862b-2f64609642a6"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Fuse_Small")
 		(at 68.58 58.42 0)
 		(unit 1)
@@ -3375,103 +3043,6 @@
 			(project "sdm27ev-cell-tap-fuses"
 				(path "/b8259b6a-c053-474c-862b-2f64609642a6"
 					(reference "F11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SM07B-ZESS-TB:SM07B-ZESS-TBLFSN")
-		(at 63.5 64.77 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cbfe9be2-12a0-440e-85bf-957c27019c16")
-		(property "Reference" "J2"
-			(at 37.338 69.596 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "SM07B-ZESS-TBLFSN"
-			(at 37.338 72.136 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "SM07B-ZESS-TB:CONN7_SM07B-ZESS_JST"
-			(at 63.5 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "SM07B-ZESS-TBLFSN"
-			(at 63.5 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b3777b1b-9720-4513-b7a4-774f2156e538")
-		)
-		(pin "1"
-			(uuid "836cf7bc-13c9-43f5-b20f-7821094fc249")
-		)
-		(pin "3"
-			(uuid "3e15de60-18df-43b5-9265-072533e2cb10")
-		)
-		(pin "4"
-			(uuid "6a4008f0-fb0d-450e-9ede-afad3ea6f7f1")
-		)
-		(pin "7"
-			(uuid "24db6bd4-6a2d-463e-804d-f9c80a9c8d4f")
-		)
-		(pin "5"
-			(uuid "7a2bc3dd-8671-4a4e-8a66-1d1aa8a3c989")
-		)
-		(pin "6"
-			(uuid "0cacdef9-6de9-4d26-bddc-217ce1f3097c")
-		)
-		(instances
-			(project "sdm27ev-cell-tap-fuses"
-				(path "/b8259b6a-c053-474c-862b-2f64609642a6"
-					(reference "J2")
 					(unit 1)
 				)
 			)
